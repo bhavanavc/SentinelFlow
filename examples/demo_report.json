@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "split": "stratified",
+    "seed": 42,
+    "held_out_category": "unseen_pattern",
+    "train_rows": 1002,
+    "calibration_rows": 334,
+    "test_rows": 464,
+    "held_out_rows": 130,
+    "feature_count": 6,
+    "fpr_budget": 0.05,
+    "fit_seconds": 0.25548787200000334,
+    "features": [
+      "duration_ms",
+      "forward_packets",
+      "total_bytes",
+      "mean_iat_ms",
+      "mean_packet_size",
+      "syn_count"
+    ],
+    "train_class_counts": {
+      "0": 709,
+      "1": 293
+    }
+  },
+  "thresholds": {
+    "rf": 0.3406112398111855,
+    "anomaly": 0.6093583582466313
+  },
+  "calibration": {
+    "accuracy": 0.9880239520958084,
+    "precision": 0.97,
+    "recall": 0.9897959183673469,
+    "f1": 0.9797979797979798,
+    "false_positive_rate": 0.012711864406779662,
+    "tn": 233,
+    "fp": 3,
+    "fn": 1,
+    "tp": 97
+  },
+  "test": {
+    "classifier": {
+      "accuracy": 0.7349137931034483,
+      "precision": 0.9814814814814815,
+      "recall": 0.4669603524229075,
+      "f1": 0.6328358208955224,
+      "false_positive_rate": 0.008438818565400843,
+      "tn": 235,
+      "fp": 2,
+      "fn": 121,
+      "tp": 106
+    },
+    "anomaly": {
+      "accuracy": 0.9719827586206896,
+      "precision": 1.0,
+      "recall": 0.9427312775330396,
+      "f1": 0.9705215419501134,
+      "false_positive_rate": 0.0,
+      "tn": 237,
+      "fp": 0,
+      "fn": 13,
+      "tp": 214
+    },
+    "hybrid": {
+      "accuracy": 0.9935344827586207,
+      "precision": 0.9912280701754386,
+      "recall": 0.9955947136563876,
+      "f1": 0.9934065934065934,
+      "false_positive_rate": 0.008438818565400843,
+      "tn": 235,
+      "fp": 2,
+      "fn": 1,
+      "tp": 226
+    }
+  },
+  "rf_average_precision": 0.9292284813114704,
+  "unseen_attack_recall": {
+    "classifier": 0.06923076923076923,
+    "anomaly": 0.9923076923076923,
+    "hybrid": 0.9923076923076923
+  },
+  "per_category_recall": {
+    "flood_pattern": 1.0,
+    "scan_pattern": 1.0,
+    "unseen_pattern": 0.9923076923076923
+  },
+  "benchmark": {
+    "rows": 464,
+    "batch_size": 128,
+    "throughput_rows_per_second": 10807.66898214983,
+    "median_batch_latency_ms": 10.85458200000744,
+    "p95_batch_latency_ms": 10.940262499977393,
+    "process_cpu_percent_one_core": 93.16956019094688,
+    "sampled_peak_rss_mb": 131.8125,
+    "rss_increase_mb": 0.02734375
+  },
+  "model_size_bytes": 548408
+}
